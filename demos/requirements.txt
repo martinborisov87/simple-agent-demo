@@ -1,0 +1,16 @@
+# Dependencies for the agent demos.
+#
+# Install with:
+#   pip install -r local/agent_presentation/demos/requirements.txt
+#
+# Authentication: the demos use Vertex AI via Application Default Credentials.
+# Make sure the following are set in your environment (the ai-service devspace
+# already has these wired up):
+#
+#   GOOGLE_CLOUD_PROJECT   — the GCP project
+#   GOOGLE_CLOUD_LOCATION  — e.g. europe-west1
+#   GOOGLE_GENAI_USE_VERTEXAI=true
+#
+# Or run `gcloud auth application-default login` locally.
+
+google-genai==1.73.1
